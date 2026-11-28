@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T07:56:02Z",
+ "built_at": "2026-11-28T17:37:10Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -7,33 +7,33 @@
  },
  "feeds": {
   "om_ecmwf": {
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-11-28T07:56:02Z",
-   "error": null
+   "error": "home: HTTP Error 429: Too Many Requests; shimla: HTTP Error 429: Too Many Requests; narkanda: HTTP Error 429: Too Many Requests; kalpa: HTTP Error 429: Too Many Requests; nako: HTTP Error 429: Too Many Requests; tabo: HTTP Error 429: Too Many Requests; kaza: HTTP Error 429: Too Many Requests; komic:"
   },
   "om_gfs": {
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-11-28T07:56:02Z",
-   "error": null
+   "error": "home: HTTP Error 429: Too Many Requests; shimla: HTTP Error 429: Too Many Requests; narkanda: HTTP Error 429: Too Many Requests; kalpa: HTTP Error 429: Too Many Requests; nako: HTTP Error 429: Too Many Requests; tabo: HTTP Error 429: Too Many Requests; kaza: HTTP Error 429: Too Many Requests; komic:"
   },
   "om_icon": {
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-11-28T07:56:02Z",
-   "error": null
+   "error": "home: HTTP Error 429: Too Many Requests; shimla: HTTP Error 429: Too Many Requests; narkanda: HTTP Error 429: Too Many Requests; kalpa: HTTP Error 429: Too Many Requests; nako: HTTP Error 429: Too Many Requests; tabo: HTTP Error 429: Too Many Requests; kaza: HTTP Error 429: Too Many Requests; komic:"
   },
   "om_hourly": {
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-11-28T07:56:02Z",
-   "error": null
+   "error": "home: HTTP Error 429: Too Many Requests; home models: HTTP Error 429: Too Many Requests; shimla: HTTP Error 429: Too Many Requests; shimla models: HTTP Error 429: Too Many Requests; narkanda: HTTP Error 429: Too Many Requests; narkanda models: HTTP Error 429: Too Many Requests; kalpa: HTTP Error 429"
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-11-28T07:56:02Z",
+   "fetched_at": "2026-11-28T17:37:10Z",
    "error": null
   },
   "imd": {
    "ok": true,
-   "fetched_at": "2026-11-28T07:56:02Z",
+   "fetched_at": "2026-11-28T17:37:10Z",
    "error": null
   }
  },
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Sat, 28 Nov 2026 07:56:03 GMT",
-  "shimla": "Sat, 28 Nov 2026 07:56:04 GMT",
-  "narkanda": "Sat, 28 Nov 2026 07:56:05 GMT",
-  "kalpa": "Sat, 28 Nov 2026 07:56:06 GMT",
-  "nako": "Sat, 28 Nov 2026 07:56:07 GMT",
-  "tabo": "Sat, 28 Nov 2026 07:56:08 GMT",
-  "kaza": "Sat, 28 Nov 2026 07:56:09 GMT",
-  "komic": "Sat, 28 Nov 2026 07:56:10 GMT",
-  "sarahan": "Sat, 28 Nov 2026 07:56:11 GMT"
+  "home": "Sat, 28 Nov 2026 17:37:10 GMT",
+  "shimla": "Sat, 28 Nov 2026 17:37:11 GMT",
+  "narkanda": "Sat, 28 Nov 2026 17:37:12 GMT",
+  "kalpa": "Sat, 28 Nov 2026 17:37:12 GMT",
+  "nako": "Sat, 28 Nov 2026 17:37:13 GMT",
+  "tabo": "Sat, 28 Nov 2026 17:37:13 GMT",
+  "kaza": "Sat, 28 Nov 2026 17:37:14 GMT",
+  "komic": "Sat, 28 Nov 2026 17:37:15 GMT",
+  "sarahan": "Sat, 28 Nov 2026 17:37:15 GMT"
  }
 }
