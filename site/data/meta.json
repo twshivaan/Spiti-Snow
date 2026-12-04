@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-03T02:29:31Z",
+ "built_at": "2026-12-04T04:26:04Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -8,39 +8,39 @@
  "feeds": {
   "om_ecmwf": {
    "ok": true,
-   "fetched_at": "2026-12-03T02:29:31Z",
+   "fetched_at": "2026-12-04T04:26:04Z",
    "error": null
   },
   "om_gfs": {
    "ok": true,
-   "fetched_at": "2026-12-03T02:29:31Z",
+   "fetched_at": "2026-12-04T04:26:04Z",
    "error": null
   },
   "om_icon": {
    "ok": true,
-   "fetched_at": "2026-12-03T02:29:31Z",
+   "fetched_at": "2026-12-04T04:26:04Z",
    "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-03T02:29:31Z",
+   "fetched_at": "2026-12-04T04:26:04Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-03T02:29:31Z",
+   "fetched_at": "2026-12-04T04:26:04Z",
    "error": null
   },
   "imd": {
-   "ok": false,
-   "fetched_at": "2026-12-02T02:47:54Z",
-   "error": "page layout not recognised, skipped"
+   "ok": true,
+   "fetched_at": "2026-12-04T04:26:04Z",
+   "error": null
   }
  },
  "manual_read_at": "2026-11-15T21:26:33Z",
  "notes_written_at": "2026-11-13T11:30:00Z",
  "first_date": "2026-11-06",
- "last_date": "2026-12-17",
+ "last_date": "2026-12-18",
  "invalid_files": [],
  "elevations": {
   "home": {
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Thu, 03 Dec 2026 02:29:31 GMT",
-  "shimla": "Thu, 03 Dec 2026 02:29:32 GMT",
-  "narkanda": "Thu, 03 Dec 2026 02:29:33 GMT",
-  "kalpa": "Thu, 03 Dec 2026 02:29:34 GMT",
-  "nako": "Thu, 03 Dec 2026 02:29:34 GMT",
-  "tabo": "Thu, 03 Dec 2026 02:29:35 GMT",
-  "kaza": "Thu, 03 Dec 2026 02:29:36 GMT",
-  "komic": "Thu, 03 Dec 2026 02:29:36 GMT",
-  "sarahan": "Thu, 03 Dec 2026 02:29:37 GMT"
+  "home": "Fri, 04 Dec 2026 04:26:05 GMT",
+  "shimla": "Fri, 04 Dec 2026 04:26:06 GMT",
+  "narkanda": "Fri, 04 Dec 2026 04:26:07 GMT",
+  "kalpa": "Fri, 04 Dec 2026 04:26:08 GMT",
+  "nako": "Fri, 04 Dec 2026 04:26:09 GMT",
+  "tabo": "Fri, 04 Dec 2026 04:26:10 GMT",
+  "kaza": "Fri, 04 Dec 2026 04:26:11 GMT",
+  "komic": "Fri, 04 Dec 2026 04:26:12 GMT",
+  "sarahan": "Fri, 04 Dec 2026 04:26:12 GMT"
  }
 }
