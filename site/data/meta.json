@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T14:19:30Z",
+ "built_at": "2026-12-15T12:02:31Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -8,39 +8,39 @@
  "feeds": {
   "om_ecmwf": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   },
   "om_gfs": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   },
   "om_icon": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   },
   "imd": {
    "ok": true,
-   "fetched_at": "2026-12-14T14:19:30Z",
+   "fetched_at": "2026-12-15T12:02:31Z",
    "error": null
   }
  },
  "manual_read_at": "2026-11-15T21:26:33Z",
  "notes_written_at": "2026-11-13T11:30:00Z",
  "first_date": "2026-11-06",
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "invalid_files": [],
  "elevations": {
   "home": {
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Mon, 14 Dec 2026 14:19:31 GMT",
-  "shimla": "Mon, 14 Dec 2026 14:19:32 GMT",
-  "narkanda": "Mon, 14 Dec 2026 14:19:33 GMT",
-  "kalpa": "Mon, 14 Dec 2026 14:19:34 GMT",
-  "nako": "Mon, 14 Dec 2026 14:19:35 GMT",
-  "tabo": "Mon, 14 Dec 2026 14:19:36 GMT",
-  "kaza": "Mon, 14 Dec 2026 14:19:37 GMT",
-  "komic": "Mon, 14 Dec 2026 14:19:38 GMT",
-  "sarahan": "Mon, 14 Dec 2026 14:19:39 GMT"
+  "home": "Tue, 15 Dec 2026 12:02:33 GMT",
+  "shimla": "Tue, 15 Dec 2026 12:02:34 GMT",
+  "narkanda": "Tue, 15 Dec 2026 12:02:35 GMT",
+  "kalpa": "Tue, 15 Dec 2026 12:02:35 GMT",
+  "nako": "Tue, 15 Dec 2026 12:02:36 GMT",
+  "tabo": "Tue, 15 Dec 2026 12:02:37 GMT",
+  "kaza": "Tue, 15 Dec 2026 12:03:10 GMT",
+  "komic": "Tue, 15 Dec 2026 12:03:11 GMT",
+  "sarahan": "Tue, 15 Dec 2026 12:03:12 GMT"
  }
 }
