@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T06:01:54Z",
+ "built_at": "2026-12-17T13:16:26Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -8,32 +8,32 @@
  "feeds": {
   "om_ecmwf": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   },
   "om_gfs": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   },
   "om_icon": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   },
   "imd": {
    "ok": true,
-   "fetched_at": "2026-12-17T06:01:54Z",
+   "fetched_at": "2026-12-17T13:16:26Z",
    "error": null
   }
  },
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Thu, 17 Dec 2026 06:01:55 GMT",
-  "shimla": "Thu, 17 Dec 2026 06:01:56 GMT",
-  "narkanda": "Thu, 17 Dec 2026 06:01:57 GMT",
-  "kalpa": "Thu, 17 Dec 2026 06:01:59 GMT",
-  "nako": "Thu, 17 Dec 2026 06:02:00 GMT",
-  "tabo": "Thu, 17 Dec 2026 06:02:33 GMT",
-  "kaza": "Thu, 17 Dec 2026 06:02:34 GMT",
-  "komic": "Thu, 17 Dec 2026 06:02:35 GMT",
-  "sarahan": "Thu, 17 Dec 2026 06:02:36 GMT"
+  "home": "Thu, 17 Dec 2026 13:16:27 GMT",
+  "shimla": "Thu, 17 Dec 2026 13:16:28 GMT",
+  "narkanda": "Thu, 17 Dec 2026 13:16:29 GMT",
+  "kalpa": "Thu, 17 Dec 2026 13:16:30 GMT",
+  "nako": "Thu, 17 Dec 2026 13:16:31 GMT",
+  "tabo": "Thu, 17 Dec 2026 13:16:32 GMT",
+  "kaza": "Thu, 17 Dec 2026 13:17:05 GMT",
+  "komic": "Thu, 17 Dec 2026 13:17:06 GMT",
+  "sarahan": "Thu, 17 Dec 2026 13:17:07 GMT"
  }
 }
