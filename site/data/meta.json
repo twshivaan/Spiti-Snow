@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T00:41:15Z",
+ "built_at": "2026-12-18T09:43:55Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -7,40 +7,40 @@
  },
  "feeds": {
   "om_ecmwf": {
-   "ok": false,
-   "fetched_at": "2026-12-17T19:46:33Z",
-   "error": "nako: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-18T09:43:55Z",
+   "error": null
   },
   "om_gfs": {
-   "ok": false,
-   "fetched_at": "2026-12-17T19:46:33Z",
-   "error": "nako: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-18T09:43:55Z",
+   "error": null
   },
   "om_icon": {
-   "ok": false,
-   "fetched_at": "2026-12-17T19:46:33Z",
-   "error": "nako: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-18T09:43:55Z",
+   "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-18T00:41:15Z",
+   "fetched_at": "2026-12-18T09:43:55Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-18T00:41:15Z",
+   "fetched_at": "2026-12-18T09:43:55Z",
    "error": null
   },
   "imd": {
    "ok": true,
-   "fetched_at": "2026-12-18T00:41:15Z",
+   "fetched_at": "2026-12-18T09:43:55Z",
    "error": null
   }
  },
  "manual_read_at": "2026-11-15T21:26:33Z",
  "notes_written_at": "2026-11-13T11:30:00Z",
  "first_date": "2026-11-06",
- "last_date": "2027-01-01",
+ "last_date": "2027-01-02",
  "invalid_files": [],
  "elevations": {
   "home": {
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Fri, 18 Dec 2026 00:41:56 GMT",
-  "shimla": "Fri, 18 Dec 2026 00:42:06 GMT",
-  "narkanda": "Fri, 18 Dec 2026 00:42:52 GMT",
-  "kalpa": "Fri, 18 Dec 2026 00:42:53 GMT",
-  "nako": "Fri, 18 Dec 2026 00:44:22 GMT",
-  "tabo": "Fri, 18 Dec 2026 00:45:46 GMT",
-  "kaza": "Fri, 18 Dec 2026 00:46:49 GMT",
-  "komic": "Fri, 18 Dec 2026 00:47:40 GMT",
-  "sarahan": "Fri, 18 Dec 2026 00:47:46 GMT"
+  "home": "Fri, 18 Dec 2026 09:43:55 GMT",
+  "shimla": "Fri, 18 Dec 2026 09:43:56 GMT",
+  "narkanda": "Fri, 18 Dec 2026 09:43:57 GMT",
+  "kalpa": "Fri, 18 Dec 2026 09:43:58 GMT",
+  "nako": "Fri, 18 Dec 2026 09:43:59 GMT",
+  "tabo": "Fri, 18 Dec 2026 09:44:00 GMT",
+  "kaza": "Fri, 18 Dec 2026 09:44:00 GMT",
+  "komic": "Fri, 18 Dec 2026 09:44:01 GMT",
+  "sarahan": "Fri, 18 Dec 2026 09:44:02 GMT"
  }
 }
