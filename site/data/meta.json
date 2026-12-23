@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T19:24:12Z",
+ "built_at": "2026-12-23T01:26:53Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -7,28 +7,28 @@
  },
  "feeds": {
   "om_ecmwf": {
-   "ok": false,
-   "fetched_at": "2026-12-22T10:22:41Z",
-   "error": "tabo: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-23T01:26:53Z",
+   "error": null
   },
   "om_gfs": {
-   "ok": false,
-   "fetched_at": "2026-12-22T10:22:41Z",
-   "error": "tabo: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-23T01:26:53Z",
+   "error": null
   },
   "om_icon": {
-   "ok": false,
-   "fetched_at": "2026-12-22T10:22:41Z",
-   "error": "tabo: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "fetched_at": "2026-12-23T01:26:53Z",
+   "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-22T19:24:12Z",
+   "fetched_at": "2026-12-23T01:26:53Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-22T19:24:12Z",
+   "fetched_at": "2026-12-23T01:26:53Z",
    "error": null
   },
   "imd": {
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Tue, 22 Dec 2026 19:24:13 GMT",
-  "shimla": "Tue, 22 Dec 2026 19:24:14 GMT",
-  "narkanda": "Tue, 22 Dec 2026 19:24:16 GMT",
-  "kalpa": "Tue, 22 Dec 2026 19:24:17 GMT",
-  "nako": "Tue, 22 Dec 2026 19:24:19 GMT",
-  "tabo": "Tue, 22 Dec 2026 19:25:22 GMT",
-  "kaza": "Tue, 22 Dec 2026 19:25:24 GMT",
-  "komic": "Tue, 22 Dec 2026 19:25:26 GMT",
-  "sarahan": "Tue, 22 Dec 2026 19:25:28 GMT"
+  "home": "Wed, 23 Dec 2026 01:26:54 GMT",
+  "shimla": "Wed, 23 Dec 2026 01:26:56 GMT",
+  "narkanda": "Wed, 23 Dec 2026 01:26:57 GMT",
+  "kalpa": "Wed, 23 Dec 2026 01:26:59 GMT",
+  "nako": "Wed, 23 Dec 2026 01:28:05 GMT",
+  "tabo": "Wed, 23 Dec 2026 01:28:06 GMT",
+  "kaza": "Wed, 23 Dec 2026 01:28:07 GMT",
+  "komic": "Wed, 23 Dec 2026 01:28:09 GMT",
+  "sarahan": "Wed, 23 Dec 2026 01:28:42 GMT"
  }
 }
