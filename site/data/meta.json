@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T23:40:29Z",
+ "built_at": "2027-01-01T07:03:21Z",
  "repo": {
   "owner": "twshivaan",
   "repo": "Spiti-Snow",
@@ -8,27 +8,27 @@
  "feeds": {
   "om_ecmwf": {
    "ok": true,
-   "fetched_at": "2026-12-31T23:40:29Z",
+   "fetched_at": "2027-01-01T07:03:21Z",
    "error": null
   },
   "om_gfs": {
    "ok": true,
-   "fetched_at": "2026-12-31T23:40:29Z",
+   "fetched_at": "2027-01-01T07:03:21Z",
    "error": null
   },
   "om_icon": {
    "ok": true,
-   "fetched_at": "2026-12-31T23:40:29Z",
+   "fetched_at": "2027-01-01T07:03:21Z",
    "error": null
   },
   "om_hourly": {
    "ok": true,
-   "fetched_at": "2026-12-31T23:40:29Z",
+   "fetched_at": "2027-01-01T07:03:21Z",
    "error": null
   },
   "metno": {
    "ok": true,
-   "fetched_at": "2026-12-31T23:40:29Z",
+   "fetched_at": "2027-01-01T07:03:21Z",
    "error": null
   },
   "imd": {
@@ -40,7 +40,7 @@
  "manual_read_at": "2026-11-15T21:26:33Z",
  "notes_written_at": "2026-11-13T11:30:00Z",
  "first_date": "2026-11-06",
- "last_date": "2027-01-15",
+ "last_date": "2027-01-16",
  "invalid_files": [],
  "elevations": {
   "home": {
@@ -81,14 +81,14 @@
   }
  },
  "metno_last_modified": {
-  "home": "Thu, 31 Dec 2026 23:40:30 GMT",
-  "shimla": "Thu, 31 Dec 2026 23:40:31 GMT",
-  "narkanda": "Thu, 31 Dec 2026 23:40:32 GMT",
-  "kalpa": "Thu, 31 Dec 2026 23:40:33 GMT",
-  "nako": "Thu, 31 Dec 2026 23:40:34 GMT",
-  "tabo": "Thu, 31 Dec 2026 23:40:35 GMT",
-  "kaza": "Thu, 31 Dec 2026 23:40:36 GMT",
-  "komic": "Thu, 31 Dec 2026 23:40:37 GMT",
-  "sarahan": "Thu, 31 Dec 2026 23:40:38 GMT"
+  "home": "Fri, 01 Jan 2027 07:03:23 GMT",
+  "shimla": "Fri, 01 Jan 2027 07:03:25 GMT",
+  "narkanda": "Fri, 01 Jan 2027 07:03:26 GMT",
+  "kalpa": "Fri, 01 Jan 2027 07:04:00 GMT",
+  "nako": "Fri, 01 Jan 2027 07:04:01 GMT",
+  "tabo": "Fri, 01 Jan 2027 07:04:02 GMT",
+  "kaza": "Fri, 01 Jan 2027 07:04:04 GMT",
+  "komic": "Fri, 01 Jan 2027 07:04:05 GMT",
+  "sarahan": "Fri, 01 Jan 2027 07:04:38 GMT"
  }
 }
